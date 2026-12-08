@@ -1,4 +1,4 @@
-# Radio-Scraper (Radio garden)
+# Radio-Scraper (Radio Garden)
 
 
 An automated, multi-process Python tool that continuously records live internet radio streams in 10-minute segments via Radio Garden, transcribes them locally using AI (`faster-whisper`), and preserves the full 10-minute audio and timestamped transcript as a context window whenever a target keyword is detected.
