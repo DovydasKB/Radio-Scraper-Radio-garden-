@@ -15,7 +15,7 @@ An automated, multi-process Python tool that continuously records live internet 
 
 * **Python 3.9+**
 * **FFmpeg:** Must be installed and available in your system `PATH`.
-  * *Windows:* `winget install Gyan.FFmpeg` (or download from [ffmpeg.org](https://ffmpeg.org/))
+  * *Windows:* `winget install Gyan.FFmpeg`
   * *Linux (Ubuntu/Debian):* `sudo apt install ffmpeg`
   * *macOS:* `brew install ffmpeg`
 * **NVIDIA GPU (Optional):** Recommended for significantly faster transcription. If unavailable, the script automatically falls back to CPU.
