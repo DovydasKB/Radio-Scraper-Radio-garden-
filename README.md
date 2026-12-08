@@ -19,10 +19,3 @@ An automated, multi-process Python tool that continuously records live internet 
   * *Linux (Ubuntu/Debian):* `sudo apt install ffmpeg`
   * *macOS:* `brew install ffmpeg`
 * **NVIDIA GPU (Optional):** Recommended for significantly faster transcription. If unavailable, the script automatically falls back to CPU.
-
-## Installation
-
-1. Clone the repository:
-   ```bash
-   git clone [https://github.com/yourusername/your-repo-name.git](https://github.com/yourusername/your-repo-name.git)
-   cd your-repo-name
